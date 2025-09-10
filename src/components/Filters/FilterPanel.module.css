@@ -1,0 +1,32 @@
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background: #050505;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.filterOptions {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.filterLabel {
+  font-size: 10px;
+  margin-right: 10px;
+}
+
+.checkboxInput {
+  margin-right: 5px;
+}
+
+.resetButton {
+  cursor: pointer;
+  background: transparent;
+  color: #fff;
+  border: none;
+}

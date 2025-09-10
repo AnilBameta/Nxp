@@ -1,0 +1,22 @@
+.header {
+  position: sticky;
+  top: 0;
+  text-align: center;
+  background: rgb(5, 5, 5);
+  display: flex;
+  padding: 20px;
+  z-index: 1000; /* keeps it above other elements */
+}
+
+.optionalFeature {
+  padding: 6px;
+  background: #a58ecb;
+  color: black;
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  position: absolute;
+  right: 5%;
+  top: 0;
+}

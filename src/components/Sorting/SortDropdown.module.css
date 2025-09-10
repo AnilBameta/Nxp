@@ -1,0 +1,19 @@
+.sortWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sortSelect {
+  outline: 0;
+  border-width: 0 0 2px;
+  background: transparent;
+  color: #fff;
+  min-width: 120px;
+  cursor: pointer;
+}
+
+.sortOption {
+  color: black;
+}
